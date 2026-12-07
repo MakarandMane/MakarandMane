@@ -65,7 +65,7 @@ I'm an active part of the WordPress community in India and globally, through **c
 - 🧩 **WordPress Core contributor**: 6.7 "Rollins", 6.8 "Cecil", 7.0 "Armstrong", and 7.1
 - 🌟 **All-Star Mentee**, WordPress Contributor Mentorship Program (Q4 2024)
 - 🌐 **General Translation Editor for Marathi**; led the first 100% Marathi translation of WordPress (4.5)
-- 🏕 **Lead organizer, WordCamp Kolhapur** 2025 and 2026, and Kolhapur WordPress meetups (since 2018)
+- 🏕 **Lead organizer, WordCamp Kolhapur** 2025 and 2026, and Kolhapur WordPress meetups (since 2016)
 - 🏫 **Facilitator & organizer, WordPress Campus Connect Kolhapur** 2025 and 2026; WP Credits mentor
 - 🤝 **Co-led Contributor Day at WordCamp Asia 2026**
 - 🎤 **Speaker** at WordCamps across India, including Pune, Mumbai, Nagpur, Ahmedabad, Bengaluru, Surat, Jaipur and WP Accessibility Day (Online)
